@@ -62,7 +62,7 @@ The first two PCA components explain approximately 83.26% of the total variance.
 ## Project Structure
 
 ```text
-Urban_Area_Analyzer/
+Urban_Area Analyzer/
 │ 
 ├── urban_clustering_env/ 
 ├── visualizations/ 
@@ -96,8 +96,8 @@ Urban_Area_Analyzer/
 Clone the repository:
 
 ```bash
-git clone <your-repository-url>
-cd Urban_
+git clone <https://github.com/nadiaCh-dnlytix/Urban_Area-Analyzer.git>
+cd Urban_Area Analyzer
 ```
 
 Create and activate a virtual environment:
